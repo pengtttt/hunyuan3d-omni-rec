@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# 大模型/权重/缓存（建议不要进Git）
+model/
+cond_encoder/
+dinov2/
+vae/
+scheduler/
+image_processor/
+
+# 推理/演示结果与数据（建议不要进Git）
+omni_inference_results/
+image-point_io/
+demos/

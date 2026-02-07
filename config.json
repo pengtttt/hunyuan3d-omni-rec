@@ -1,0 +1,12 @@
+{
+    "target": "hy3dshape.pipelines.Hunyuan3DOmniSiTFlowMatchingPipeline",
+    "params": {
+        "box_v": 1.01,
+        "octree_resolution": 2048,
+        "num_chunks": 50000,
+        "mc_level": 0.0,
+        "output_type": "mesh",
+        "num_inference_steps": 50,
+        "scaling_factor": 1.0079887561230991
+    }
+}
