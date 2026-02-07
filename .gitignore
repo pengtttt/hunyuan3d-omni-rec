@@ -10,7 +10,7 @@ desktop.ini
 
 # 大模型/权重/缓存（建议不要进Git）
 model/
-cond_encoder/
+cond_encoder/pytorch_model.bin
 dinov2/
 vae/
 scheduler/

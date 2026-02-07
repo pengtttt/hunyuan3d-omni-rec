@@ -1,0 +1,24 @@
+{
+    "target": "hy3dshape.models.conditioners.omni_encoder.OmniEncoder",
+    "params": {
+        "image_encoder": {
+            "target": "hy3dshape.models.conditioners.omni_encoder.DinoImageEncoder",
+            "params": {
+                "version": "c:\\Users\\Administrator\\Desktop\\HY-Omni-ptj\\dinov2\\models--facebook--dinov2-large\\snapshots\\47b73eefe95e8d44ec3623f8890bd894b6ea2d6c",
+                "image_size": 518,
+                "use_cls_token": true
+            }
+        },
+        "num_freqs": 8,
+        "include_pi": false,
+        "width": 1024,
+        "drop_point": true,
+        "drop_ratio": 0,
+        "random_noise": true,
+        "noise_ratio": 0.2,
+        "noise_scales": [
+            0.01,
+            0.02
+        ]
+    }
+}
