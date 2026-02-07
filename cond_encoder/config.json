@@ -4,7 +4,7 @@
         "image_encoder": {
             "target": "hy3dshape.models.conditioners.omni_encoder.DinoImageEncoder",
             "params": {
-                "version": "c:\\Users\\Administrator\\Desktop\\HY-Omni-ptj\\dinov2\\models--facebook--dinov2-large\\snapshots\\47b73eefe95e8d44ec3623f8890bd894b6ea2d6c",
+                "version": "D:\\PengTianjian\\3D_rec\\Hunyuan3D-Omni\\dinov2",
                 "image_size": 518,
                 "use_cls_token": true
             }
